@@ -147,39 +147,50 @@ make -f fedora/Makefile check
 %make_install -f fedora/Makefile PREFIX=%{_prefix} LIBDIR=%{_libdir} SYSCONFDIR=%{_sysconfdir}
 
 %files -n regolith-look-nord
+%dir /usr/share/regolith-look
 /usr/share/regolith-look/nord
 
 %files -n regolith-look-blackhole
+%dir /usr/share/regolith-look
 /usr/share/regolith-look/blackhole
 /usr/share/backgrounds/regolith-blackhole-v1.0.0.png
 
 %files -n regolith-look-gruvbox
+%dir /usr/share/regolith-look
 /usr/share/regolith-look/gruvbox
 
 %files -n regolith-look-solarized-dark
+%dir /usr/share/regolith-look
 /usr/share/regolith-look/solarized-dark
 
 %files -n regolith-look-nevil
+%dir /usr/share/regolith-look
 /usr/share/regolith-look/nevil
 
 %files -n regolith-look-dracula
+%dir /usr/share/regolith-look
 /usr/share/regolith-look/dracula
 
 %files -n regolith-look-ayu
+%dir /usr/share/regolith-look
 /usr/share/regolith-look/ayu
 
 %files -n regolith-look-ayu-dark
+%dir /usr/share/regolith-look
 /usr/share/regolith-look/ayu-dark
 
 %files -n regolith-look-ayu-mirage
+%dir /usr/share/regolith-look
 /usr/share/regolith-look/ayu-mirage
 
 %files -n regolith-look-i3-default
+%dir /usr/share/regolith-look
 /usr/share/regolith-look/i3-default
 
 %files -n regolith-look-lascaille
+%dir /usr/share/regolith-look
 /usr/share/regolith-look/lascaille
 
 %changelog
-* Fri Nov 20 2026 Joseph Moon <joemoonmeta@meta.com> - 0.11.0-1
+* Sat Dec 05 2026 Joseph Moon <joemoonmeta@meta.com> - 0.11.0-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
