@@ -125,7 +125,7 @@ A look intended to match the default i3 experience
 %package -n regolith-look-lascaille
 Summary:        i3 inspired look
 Requires:       ayu-theme
-Requires:       papirus-icon-theme
+Requires:       papirus-icon-theme-dark
 Requires:       fonts-nerd-font-bitstreamverasansmono >= 3.5.1
 Requires:       regolith-look-default-loader
 Provides:       regolith-look-2
@@ -192,5 +192,5 @@ make -f fedora/Makefile check
 /usr/share/regolith-look/lascaille
 
 %changelog
-* Sat Dec 05 2026 Joseph Moon <joemoonmeta@meta.com> - 0.11.0-1
+* Sun Dec 06 2026 Joseph Moon <joemoonmeta@meta.com> - 0.11.0-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
