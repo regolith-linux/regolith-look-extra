@@ -39,6 +39,7 @@ Regolith Look with dark color scheme, Arc icons, Source Code Pro font, and Ayu G
 %package -n regolith-look-gruvbox
 Summary:        Gruvbox look for Regolith
 Requires:       gruvbox-gtk
+Requires:       moka-icon-theme
 Requires:       fonts-nerd-font-cousine >= 3.5.1
 Requires:       regolith-look-default-loader
 Provides:       regolith-look-2
@@ -60,6 +61,7 @@ Regolith Look with Solarized dark color scheme, Arc icons, Meslo font, and solar
 
 %package -n regolith-look-nevil
 Summary:        A light look for Regolith
+Requires:       moka-icon-theme
 Requires:       fonts-nerd-font-mononoki >= 3.5.1
 Requires:       whitesur-gtk-theme
 Requires:       regolith-look-default-loader
