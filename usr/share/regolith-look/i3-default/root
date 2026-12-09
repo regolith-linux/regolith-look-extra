@@ -51,7 +51,7 @@ regolith.lockscreen.wallpaper.color.shading.type:
 ! -- Theme elements
 ! --------------------------------------------
 
-gtk.theme_name: Adwaita-dark
+gtk.theme_name: Adwaita
 gtk.icon_theme_name: Adwaita
 gtk.color_scheme: prefer-dark
 
