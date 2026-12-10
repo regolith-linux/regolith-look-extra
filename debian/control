@@ -128,3 +128,36 @@ Depends: ${misc:Depends},
 Provides: regolith-look-2
 Description: i3 inspired look
  A look intended to match the default i3 experience
+
+Package: regolith-look-lunaria-light
+Architecture: any
+Depends: ${misc:Depends},
+  fonts-nerd-font-hack (>= 3.5.1),
+  papirus-icon-theme,
+  regolith-look-default-loader
+Provides: regolith-look-2
+Description: Lunaria Light look for Regolith
+ Regolith Look with the Lunaria Light palette, Papirus icons,
+ Hack font, and the Adwaita GTK theme in light mode
+
+Package: regolith-look-lunaria-dark
+Architecture: any
+Depends: ${misc:Depends},
+  fonts-nerd-font-hack (>= 3.5.1),
+  papirus-icon-theme,
+  regolith-look-default-loader
+Provides: regolith-look-2
+Description: Lunaria Dark look for Regolith
+ Regolith Look with the Lunaria Dark palette, Papirus icons,
+ Hack font, and the Adwaita GTK theme in dark mode
+
+Package: regolith-look-lunaria-eclipse
+Architecture: any
+Depends: ${misc:Depends},
+  fonts-nerd-font-hack (>= 3.5.1),
+  papirus-icon-theme,
+  regolith-look-default-loader
+Provides: regolith-look-2
+Description: Lunaria Eclipse look for Regolith
+ Regolith Look with the Lunaria Eclipse palette, Papirus icons,
+ Hack font, and the Adwaita GTK theme in dark mode
