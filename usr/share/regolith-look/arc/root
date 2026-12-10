@@ -1,0 +1,110 @@
+! --------------------------------------------
+! -- This file is in the Xresource file format
+! --------------------------------------------
+
+! --------------------------------------------
+! -- Look name
+! --------------------------------------------
+
+regolith.look: arc
+
+! --------------------------------------------
+! -- Colors
+! --------------------------------------------
+
+! Arc-Dark, from arc-theme 20221218 (https://github.com/jnsh/arc-theme):
+! common/gtk-3.0/sass/_colors.scss for the dark variant
+#define color_bg             #383c4a
+#define color_base           #404552
+#define color_fg             #d3dae3
+#define color_header         #2f343f
+#define color_sidebar        #353945
+#define color_selected       #5294e2
+#define color_selected_fg    #ffffff
+#define color_hover          #454c5c
+#define color_icon           #90939b
+#define color_icon_unfocused #666a74
+#define color_warning        #f27835
+#define color_error          #fc4138
+#define color_success        #73d216
+#define color_suggested      #4dadd4
+#define color_destructive    #f04a50
+! Arc has no yellow or purple of its own; these two come from the GNOME
+! palette in the same release, common/gtk-4.0/sass/_libadwaita.scss
+! ($yellow_3 and $purple_1)
+#define color_yellow         #f6d32d
+#define color_purple         #dc8add
+
+! --------------------------------------------
+! -- Wallpaper
+! --------------------------------------------
+
+! -- Specify either a complete file path to an image
+
+regolith.wallpaper.file:
+regolith.wallpaper.options:
+
+!-- *Or* specify a color
+
+regolith.wallpaper.color.primary: color_bg
+
+!-- If specifying a primary color, optional additional settings
+
+regolith.wallpaper.color.secondary: color_header
+regolith.wallpaper.color.shading.type: vertical
+
+! --------------------------------------------
+! -- Lockscreen Wallpaper
+! --------------------------------------------
+
+!-- the following keys can be set to specify the lockscreen background, as above with desktop wallpaper
+
+! -- Specify either a complete file path to an image
+! -- and (optionally) options how to display the file
+
+regolith.lockscreen.wallpaper.file:
+regolith.lockscreen.wallpaper.options:
+
+!-- *Or* specify a color
+
+regolith.lockscreen.wallpaper.color.primary: color_bg
+
+!-- If specifying a primary color, optional additional settings
+
+regolith.lockscreen.wallpaper.color.secondary:
+regolith.lockscreen.wallpaper.color.shading.type:
+
+! --------------------------------------------
+! -- Theme elements
+! --------------------------------------------
+
+gtk.theme_name: Arc-Dark
+gtk.icon_theme_name: Arc
+gtk.color_scheme: prefer-dark
+
+! --------------------------------------------
+! -- Fonts
+! --------------------------------------------
+
+#define gtk_font_name Sans 11
+#define gtk_document_font_name Sans 11
+#define gtk_monospace_font_name RobotoMono Nerd Font 11
+
+gtk.font_name: gtk_font_name
+gtk.document_font_name: gtk_document_font_name
+gtk.monospace_font_name: gtk_monospace_font_name
+
+! --------------------------------------------
+! -- Component resources
+! --------------------------------------------
+
+#include "/usr/share/regolith-look/arc/i3xrocks"
+#include "/usr/share/regolith-look/arc/wm"
+#include "/usr/share/regolith-look/arc/gnome-terminal"
+
+! --------------------------------------------
+! -- Loader Path - Path to script responsible
+! -- for configuring UI from Xres values
+! --------------------------------------------
+
+regolith.look.loader: /usr/share/regolith-look/default_loader.sh
