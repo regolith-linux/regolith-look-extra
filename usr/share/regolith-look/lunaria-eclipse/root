@@ -32,6 +32,8 @@ regolith.look: lunaria-eclipse
 #define color_vivid_violet      #9e92ec
 #define color_vivid_magenta     #de8ac6
 #define color_hc_red            #f9a790
+#define color_hc_blue           #8bc5fb
+#define color_hc_violet         #bdb4ff
 #define color_bg_highlight      #004d6f
 #define color_term_low_red      #83615b
 #define color_term_low_yellow   #a69875

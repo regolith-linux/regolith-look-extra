@@ -32,6 +32,8 @@ regolith.look: lunaria-light
 #define color_vivid_violet      #4f447a
 #define color_vivid_magenta     #783f62
 #define color_hc_red            #683824
+#define color_hc_blue           #234b69
+#define color_hc_violet         #484069
 #define color_bg_highlight      #f7cb46
 #define color_term_low_red      #783c1f
 #define color_term_low_yellow   #8f750b
