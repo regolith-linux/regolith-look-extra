@@ -1,0 +1,125 @@
+! --------------------------------------------
+! -- This file is in the Xresource file format
+! --------------------------------------------
+
+! --------------------------------------------
+! -- Look name
+! --------------------------------------------
+
+regolith.look: lunaria-dark
+
+! --------------------------------------------
+! -- Colors
+! --------------------------------------------
+
+! Lunaria Dark, from lunaria-dark.json in https://github.com/dfoxfranke/lunaria
+! (commit d2e6b5d), converted to hex as its lunarize.py does. The names are
+! the role names that every Lunaria palette shares.
+#define color_emph_bg           #263941
+#define color_bg                #36464e
+#define color_de_emph_bg        #404f56
+#define color_de_emph_fg        #78828a
+#define color_fg                #caced8
+#define color_emph_fg           #dfe2ed
+#define color_black             #36464e
+#define color_dark_gray         #404f56
+#define color_light_gray        #caced8
+#define color_white             #dfe2ed
+#define color_vivid_red         #ff9a7b
+#define color_vivid_yellow      #f1ca59
+#define color_vivid_green       #8acc86
+#define color_vivid_blue        #53a1de
+#define color_vivid_violet      #9f94ec
+#define color_vivid_magenta     #df8cc7
+#define color_hc_red            #f9a892
+#define color_hc_blue           #8cc6fc
+#define color_hc_violet         #beb5ff
+#define color_bg_highlight      #005376
+#define color_term_low_red      #846560
+#define color_term_low_yellow   #a79a79
+#define color_term_low_green    #809984
+#define color_term_low_blue     #7e98b4
+#define color_term_low_violet   #555673
+#define color_term_low_magenta  #866c83
+#define color_term_high_red     #bb928b
+#define color_term_high_yellow  #f1dfb6
+#define color_term_high_green   #bfdcc2
+#define color_term_high_blue    #bddcff
+#define color_term_high_violet  #777798
+#define color_term_high_magenta #bf9db9
+
+! --------------------------------------------
+! -- Wallpaper
+! --------------------------------------------
+
+! -- Specify either a complete file path to an image
+
+regolith.wallpaper.file:
+regolith.wallpaper.options:
+
+!-- *Or* specify a color
+
+regolith.wallpaper.color.primary: color_bg
+
+!-- If specifying a primary color, optional additional settings
+
+regolith.wallpaper.color.secondary: color_emph_bg
+regolith.wallpaper.color.shading.type: vertical
+
+! --------------------------------------------
+! -- Lockscreen Wallpaper
+! --------------------------------------------
+
+!-- the following keys can be set to specify the lockscreen background, as above with desktop wallpaper
+
+! -- Specify either a complete file path to an image
+! -- and (optionally) options how to display the file
+
+regolith.lockscreen.wallpaper.file:
+regolith.lockscreen.wallpaper.options:
+
+!-- *Or* specify a color
+
+regolith.lockscreen.wallpaper.color.primary: color_bg
+
+!-- If specifying a primary color, optional additional settings
+
+regolith.lockscreen.wallpaper.color.secondary:
+regolith.lockscreen.wallpaper.color.shading.type:
+
+! --------------------------------------------
+! -- Theme elements
+! --------------------------------------------
+
+! There is no Lunaria GTK theme; Adwaita is built into GTK, and the color
+! scheme selects its dark variant
+gtk.theme_name: Adwaita
+gtk.icon_theme_name: Papirus-Dark
+gtk.color_scheme: prefer-dark
+
+! --------------------------------------------
+! -- Fonts
+! --------------------------------------------
+
+#define gtk_font_name Sans 11
+#define gtk_document_font_name Sans 11
+#define gtk_monospace_font_name Hack Nerd Font Mono 11
+
+gtk.font_name: gtk_font_name
+gtk.document_font_name: gtk_document_font_name
+gtk.monospace_font_name: gtk_monospace_font_name
+
+! --------------------------------------------
+! -- Component resources
+! --------------------------------------------
+
+#include "/usr/share/regolith-look/lunaria-dark/i3xrocks"
+#include "/usr/share/regolith-look/lunaria-dark/wm"
+#include "/usr/share/regolith-look/lunaria-dark/gnome-terminal"
+
+! --------------------------------------------
+! -- Loader Path - Path to script responsible
+! -- for configuring UI from Xres values
+! --------------------------------------------
+
+regolith.look.loader: /usr/share/regolith-look/default_loader.sh

@@ -1,0 +1,54 @@
+/* Lunaria Dark */
+
+.root_box {
+  margin: 8px;
+}
+
+window {
+  background-color: #36464e;
+  color: #caced8;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #53a1de;
+}
+
+.filter_entry {
+  border: none;
+  background: none;
+  color: #dfe2ed;
+  caret-color: #caced8;
+  min-height: 36px;
+  min-width: 320px;
+}
+
+.notebook {
+  border: none;
+}
+
+.notebook header,
+.notebook stack,
+.notebook treeview {
+  background-color: #36464e;
+  color: #caced8;
+}
+
+.notebook tab label {
+  color: #78828a;
+}
+
+.notebook tab:checked label {
+  color: #53a1de;
+}
+
+.notebook treeview:selected {
+  background-color: #005376;
+  color: #dfe2ed;
+}
+
+.help_heading {
+  color: #53a1de;
+}
+
+.keybindings {
+  font-family: Hack Nerd Font;
+}
