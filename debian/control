@@ -110,7 +110,6 @@ Description: User contributed Ayu Mirage theme
 Package: regolith-look-i3-default
 Architecture: any
 Depends: ${misc:Depends},
-  gnome-themes-extra-data,
   fonts-nerd-font-dejavusansmono (>= 3.5.1),
   adwaita-icon-theme,
   regolith-look-default-loader
