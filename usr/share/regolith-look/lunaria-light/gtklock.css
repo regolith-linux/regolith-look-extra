@@ -1,0 +1,20 @@
+/* The sway lock screen (gtklock) in Lunaria Light. The sway lock shows
+   no lock-screen color of its own, so the window takes the background color
+   that the X11 lock screen gets from regolith.lockscreen.wallpaper.color.primary,
+   and the clock and prompt sit on a panel in the emphasized background. */
+
+window {
+  background-color: #ebe4e1;
+}
+
+#window-box {
+  background-color: #f5eeea;
+  border-radius: 8px;
+  padding: 24px 36px;
+}
+
+#clock-label,
+#date-label,
+#input-label {
+  color: #3e3c3d;
+}

@@ -1,0 +1,22 @@
+gnome.terminal.color0:    color_black
+gnome.terminal.color1:    color_term_low_red
+gnome.terminal.color2:    color_term_low_green
+gnome.terminal.color3:    color_term_low_yellow
+gnome.terminal.color4:    color_term_low_violet
+gnome.terminal.color5:    color_term_low_magenta
+gnome.terminal.color6:    color_term_low_blue
+gnome.terminal.color7:    color_light_gray
+gnome.terminal.color8:    color_dark_gray
+gnome.terminal.color9:    color_term_high_red
+gnome.terminal.color10:   color_term_high_green
+gnome.terminal.color11:   color_term_high_yellow
+gnome.terminal.color12:   color_term_high_violet
+gnome.terminal.color13:   color_term_high_magenta
+gnome.terminal.color14:   color_term_high_blue
+gnome.terminal.color15:   color_white
+
+gnome.terminal.background-color: color_bg
+gnome.terminal.foreground-color: color_fg
+
+gnome.terminal.font:      gtk_monospace_font_name
+gnome.terminal.scrollbar: never

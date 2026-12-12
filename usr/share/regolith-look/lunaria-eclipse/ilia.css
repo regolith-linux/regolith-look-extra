@@ -1,0 +1,54 @@
+/* Lunaria Eclipse */
+
+.root_box {
+  margin: 8px;
+}
+
+window {
+  background-color: #323f46;
+  color: #c9cdd7;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #509fde;
+}
+
+.filter_entry {
+  border: none;
+  background: none;
+  color: #dfe2ed;
+  caret-color: #c9cdd7;
+  min-height: 36px;
+  min-width: 320px;
+}
+
+.notebook {
+  border: none;
+}
+
+.notebook header,
+.notebook stack,
+.notebook treeview {
+  background-color: #323f46;
+  color: #c9cdd7;
+}
+
+.notebook tab label {
+  color: #778087;
+}
+
+.notebook tab:checked label {
+  color: #509fde;
+}
+
+.notebook treeview:selected {
+  background-color: #004d6f;
+  color: #dfe2ed;
+}
+
+.help_heading {
+  color: #509fde;
+}
+
+.keybindings {
+  font-family: Hack Nerd Font;
+}

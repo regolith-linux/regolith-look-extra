@@ -1,0 +1,54 @@
+/* Lunaria Light */
+
+.root_box {
+  margin: 8px;
+}
+
+window {
+  background-color: #ebe4e1;
+  color: #484646;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #124d71;
+}
+
+.filter_entry {
+  border: none;
+  background: none;
+  color: #3e3c3d;
+  caret-color: #484646;
+  min-height: 36px;
+  min-width: 320px;
+}
+
+.notebook {
+  border: none;
+}
+
+.notebook header,
+.notebook stack,
+.notebook treeview {
+  background-color: #ebe4e1;
+  color: #484646;
+}
+
+.notebook tab label {
+  color: #827e7d;
+}
+
+.notebook tab:checked label {
+  color: #124d71;
+}
+
+.notebook treeview:selected {
+  background-color: #f7cb46;
+  color: #3e3c3d;
+}
+
+.help_heading {
+  color: #124d71;
+}
+
+.keybindings {
+  font-family: Hack Nerd Font;
+}
