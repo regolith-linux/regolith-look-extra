@@ -1,0 +1,20 @@
+/* The sway lock screen (gtklock) in Arc-Dark. The sway lock shows no
+   lock-screen color of its own, so the window takes the background color
+   that the X11 lock screen gets from regolith.lockscreen.wallpaper.color.primary,
+   and the clock and prompt sit on a panel in Arc-Dark's header color. */
+
+window {
+  background-color: #383c4a;
+}
+
+#window-box {
+  background-color: #2f343f;
+  border-radius: 8px;
+  padding: 24px 36px;
+}
+
+#clock-label,
+#date-label,
+#input-label {
+  color: #d3dae3;
+}

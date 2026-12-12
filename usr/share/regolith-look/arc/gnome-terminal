@@ -1,0 +1,22 @@
+gnome.terminal.color0:    color_base
+gnome.terminal.color1:    color_error
+gnome.terminal.color2:    color_success
+gnome.terminal.color3:    color_yellow
+gnome.terminal.color4:    color_selected
+gnome.terminal.color5:    color_purple
+gnome.terminal.color6:    color_suggested
+gnome.terminal.color7:    color_fg
+gnome.terminal.color8:    color_icon
+gnome.terminal.color9:    color_error
+gnome.terminal.color10:   color_success
+gnome.terminal.color11:   color_yellow
+gnome.terminal.color12:   color_selected
+gnome.terminal.color13:   color_purple
+gnome.terminal.color14:   color_suggested
+gnome.terminal.color15:   color_selected_fg
+
+gnome.terminal.background-color: color_header
+gnome.terminal.foreground-color: color_fg
+
+gnome.terminal.font:      gtk_monospace_font_name
+gnome.terminal.scrollbar: never

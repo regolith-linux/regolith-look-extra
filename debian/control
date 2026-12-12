@@ -110,7 +110,6 @@ Description: User contributed Ayu Mirage theme
 Package: regolith-look-i3-default
 Architecture: any
 Depends: ${misc:Depends},
-  gnome-themes-extra-data,
   fonts-nerd-font-dejavusansmono (>= 3.5.1),
   adwaita-icon-theme,
   regolith-look-default-loader
@@ -161,3 +160,15 @@ Provides: regolith-look-2
 Description: Lunaria Eclipse look for Regolith
  Regolith Look with the Lunaria Eclipse palette, Papirus icons,
  Hack font, and the Adwaita GTK theme in dark mode
+
+Package: regolith-look-arc
+Architecture: any
+Depends: ${misc:Depends},
+  arc-icon-theme,
+  arc-theme,
+  fonts-nerd-font-robotomono (>= 3.5.1),
+  regolith-look-default-loader
+Provides: regolith-look-2
+Description: Arc look for Regolith
+ Regolith Look with the Arc-Dark colors, Arc icons,
+ Roboto Mono font, and the Arc-Dark GTK theme
