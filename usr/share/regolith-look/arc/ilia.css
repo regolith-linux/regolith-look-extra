@@ -1,0 +1,54 @@
+/* Arc-Dark */
+
+.root_box {
+  margin: 8px;
+}
+
+window {
+  background-color: #383c4a;
+  color: #d3dae3;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #5294e2;
+}
+
+.filter_entry {
+  border: none;
+  background: none;
+  color: #d3dae3;
+  caret-color: #d3dae3;
+  min-height: 36px;
+  min-width: 320px;
+}
+
+.notebook {
+  border: none;
+}
+
+.notebook header,
+.notebook stack,
+.notebook treeview {
+  background-color: #383c4a;
+  color: #d3dae3;
+}
+
+.notebook tab label {
+  color: #90939b;
+}
+
+.notebook tab:checked label {
+  color: #5294e2;
+}
+
+.notebook treeview:selected {
+  background-color: #5294e2;
+  color: #ffffff;
+}
+
+.help_heading {
+  color: #5294e2;
+}
+
+.keybindings {
+  font-family: RobotoMono Nerd Font;
+}

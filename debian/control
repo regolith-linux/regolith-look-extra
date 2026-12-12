@@ -127,3 +127,15 @@ Depends: ${misc:Depends},
 Provides: regolith-look-2
 Description: i3 inspired look
  A look intended to match the default i3 experience
+
+Package: regolith-look-arc
+Architecture: any
+Depends: ${misc:Depends},
+  arc-icon-theme,
+  arc-theme,
+  fonts-nerd-font-robotomono (>= 3.5.1),
+  regolith-look-default-loader
+Provides: regolith-look-2
+Description: Arc look for Regolith
+ Regolith Look with the Arc-Dark colors, Arc icons,
+ Roboto Mono font, and the Arc-Dark GTK theme
