@@ -95,8 +95,32 @@ install-regolith-look-lascaille:
 	$(CP) usr/share/regolith-look/lascaille "$(DESTDIR)/usr/share/regolith-look/"
 	@$(MAKE) -f fedora/Makefile post-install
 
+.PHONY: install-regolith-look-lunaria-light
+install-regolith-look-lunaria-light:
+	$(INSTALL) -d "$(DESTDIR)/usr/share/regolith-look"
+	$(CP) usr/share/regolith-look/lunaria-light "$(DESTDIR)/usr/share/regolith-look/"
+	@$(MAKE) -f fedora/Makefile post-install
+
+.PHONY: install-regolith-look-lunaria-dark
+install-regolith-look-lunaria-dark:
+	$(INSTALL) -d "$(DESTDIR)/usr/share/regolith-look"
+	$(CP) usr/share/regolith-look/lunaria-dark "$(DESTDIR)/usr/share/regolith-look/"
+	@$(MAKE) -f fedora/Makefile post-install
+
+.PHONY: install-regolith-look-lunaria-eclipse
+install-regolith-look-lunaria-eclipse:
+	$(INSTALL) -d "$(DESTDIR)/usr/share/regolith-look"
+	$(CP) usr/share/regolith-look/lunaria-eclipse "$(DESTDIR)/usr/share/regolith-look/"
+	@$(MAKE) -f fedora/Makefile post-install
+
+.PHONY: install-regolith-look-arc
+install-regolith-look-arc:
+	$(INSTALL) -d "$(DESTDIR)/usr/share/regolith-look"
+	$(CP) usr/share/regolith-look/arc "$(DESTDIR)/usr/share/regolith-look/"
+	@$(MAKE) -f fedora/Makefile post-install
+
 .PHONY: install post-install
-install: install-regolith-look-nord install-regolith-look-blackhole install-regolith-look-gruvbox install-regolith-look-solarized-dark install-regolith-look-nevil install-regolith-look-dracula install-regolith-look-ayu install-regolith-look-ayu-dark install-regolith-look-ayu-mirage install-regolith-look-i3-default install-regolith-look-lascaille
+install: install-regolith-look-nord install-regolith-look-blackhole install-regolith-look-gruvbox install-regolith-look-solarized-dark install-regolith-look-nevil install-regolith-look-dracula install-regolith-look-ayu install-regolith-look-ayu-dark install-regolith-look-ayu-mirage install-regolith-look-i3-default install-regolith-look-lascaille install-regolith-look-lunaria-light install-regolith-look-lunaria-dark install-regolith-look-lunaria-eclipse install-regolith-look-arc
 
 post-install:
 	@if [ -z "$(DESTDIR)" ]; then \
