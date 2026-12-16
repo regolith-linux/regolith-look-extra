@@ -135,6 +135,51 @@ Provides:       regolith-look-2
 %description -n regolith-look-lascaille
 A look intended to match the default i3 experience
 
+%package -n regolith-look-lunaria-light
+Summary:        Lunaria Light look for Regolith
+Requires:       fonts-nerd-font-hack >= 3.5.1
+Requires:       regolith-look-default-loader
+Requires:       papirus-icon-theme-light
+Provides:       regolith-look-2
+
+%description -n regolith-look-lunaria-light
+Regolith Look with the Lunaria Light palette, Papirus icons,
+Hack font, and the Adwaita GTK theme in light mode
+
+%package -n regolith-look-lunaria-dark
+Summary:        Lunaria Dark look for Regolith
+Requires:       fonts-nerd-font-hack >= 3.5.1
+Requires:       papirus-icon-theme-dark
+Requires:       regolith-look-default-loader
+Provides:       regolith-look-2
+
+%description -n regolith-look-lunaria-dark
+Regolith Look with the Lunaria Dark palette, Papirus icons,
+Hack font, and the Adwaita GTK theme in dark mode
+
+%package -n regolith-look-lunaria-eclipse
+Summary:        Lunaria Eclipse look for Regolith
+Requires:       fonts-nerd-font-hack >= 3.5.1
+Requires:       papirus-icon-theme-dark
+Requires:       regolith-look-default-loader
+Provides:       regolith-look-2
+
+%description -n regolith-look-lunaria-eclipse
+Regolith Look with the Lunaria Eclipse palette, Papirus icons,
+Hack font, and the Adwaita GTK theme in dark mode
+
+%package -n regolith-look-arc
+Summary:        Arc look for Regolith
+Requires:       arc-icon-theme
+Requires:       arc-theme
+Requires:       fonts-nerd-font-robotomono >= 3.5.1
+Requires:       regolith-look-default-loader
+Provides:       regolith-look-2
+
+%description -n regolith-look-arc
+Regolith Look with the Arc-Dark colors, Arc icons,
+Roboto Mono font, and the Arc-Dark GTK theme
+
 %prep
 %autosetup -n %{name}-%{version}
 
@@ -193,6 +238,22 @@ make -f fedora/Makefile check
 %dir /usr/share/regolith-look
 /usr/share/regolith-look/lascaille
 
+%files -n regolith-look-lunaria-light
+%dir /usr/share/regolith-look
+/usr/share/regolith-look/lunaria-light
+
+%files -n regolith-look-lunaria-dark
+%dir /usr/share/regolith-look
+/usr/share/regolith-look/lunaria-dark
+
+%files -n regolith-look-lunaria-eclipse
+%dir /usr/share/regolith-look
+/usr/share/regolith-look/lunaria-eclipse
+
+%files -n regolith-look-arc
+%dir /usr/share/regolith-look
+/usr/share/regolith-look/arc
+
 %changelog
-* Sun Dec 06 2026 Joseph Moon <joemoonmeta@meta.com> - 0.11.0-1
+* Mon Dec 14 2026 Joseph Moon <joemoonmeta@meta.com> - 0.11.0-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
