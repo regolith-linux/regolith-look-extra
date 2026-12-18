@@ -172,3 +172,14 @@ Provides: regolith-look-2
 Description: Arc look for Regolith
  Regolith Look with the Arc-Dark colors, Arc icons,
  Roboto Mono font, and the Arc-Dark GTK theme
+
+Package: regolith-look-one-dark
+Architecture: any
+Depends: ${misc:Depends},
+  adwaita-icon-theme,
+  fonts-nerd-font-sourcecodepro (>= 3.5.1),
+  regolith-look-default-loader
+Provides: regolith-look-2
+Description: One Dark look for Regolith
+ Regolith Look with the One Dark color scheme, Adwaita icons,
+ Source Code Pro font, and the Adwaita GTK theme in dark mode
