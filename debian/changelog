@@ -1,3 +1,25 @@
+regolith-look-extra (0.12.0) jammy; urgency=medium
+
+  [ Joseph Moon ]
+  * fedora: add generated Makefile with DESTDIR-aware install targets
+  * fedora: add generated RPM spec and COPR build entry point
+  * fedora: gruvbox and nevil require moka-icon-theme
+  * fix: stop picom aborting when the screen locks with a look's picom.conf
+  * fedora: build with Packit (PR checks, unstable on push, testing on release)
+
+  [ Carlos Fernandez ]
+  * fedora: regenerate packaging with the updated generator
+  * fix(look): i3-default uses Adwaita with prefer-dark instead of Adwaita-dark
+
+  [ rego-port-bot ]
+  * feat: add the Lunaria Light, Dark and Eclipse looks
+  * feat: add the Arc look
+  * fix(lunaria): readable blue in the Dark and Eclipse terminals
+  * feat: add the One Dark look
+  * build(fedora): bring the Fedora packaging up to date with the COPR build
+
+ -- Regolith Linux <regolith.linux@gmail.com>  Wed, 30 Dec 2026 08:39:34 -0800
+
 regolith-look-extra (0.11.0) jammy; urgency=medium
 
   [ rego-port-bot ]
